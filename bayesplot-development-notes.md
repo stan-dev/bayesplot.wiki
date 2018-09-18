@@ -6,3 +6,5 @@ The function `skip_on_cran()` will skip a time-consuming and dependency-heavy te
 Sys.setenv(NOT_CRAN = "false")
 devtools::test()
 ```
+
+Currently, all of the visual unit tests are set to skip on CRAN because spurious false positives can be raised due to which fonts or other software are installed on the testing machine.
